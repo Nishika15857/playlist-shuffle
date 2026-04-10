@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Playlist Shuffle System</title>
+    <meta name="description" content="Dynamic Music Control using Doubly Linked List">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-compact-disc fa-spin"></i>
+            <span>BeatNode</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#demo">Live Demo</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="btn-primary-outline"><i class="fa-solid fa-moon"></i></button>
+        </div>
+    </nav>
+
+    <!-- HOMEPAGE (Landing Section) -->
+    <header id="home" class="hero-section">
+        <div class="hero-bg" style="background-image: url('assets/hero-bg.png');"></div>
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <div class="glow-sphere"></div>
+            <h1 class="hero-title">Smart Playlist <span class="text-gradient">Shuffle System</span></h1>
+            <h2 class="hero-subtitle">Dynamic Music Control using Doubly Linked List</h2>
+            <p class="hero-tagline">Play &bull; Navigate &bull; Shuffle Seamlessly</p>
+            <div class="hero-buttons">
+                <a href="#demo" class="btn btn-primary"><i class="fa-solid fa-play"></i> Try Demo</a>
+                <a href="#features" class="btn btn-secondary"><i class="fa-solid fa-compass"></i> Explore Features</a>
+            </div>
+        </div>
+        <div class="floating-icons">
+            <i class="fa-solid fa-music icon-1"></i>
+            <i class="fa-solid fa-headphones icon-2"></i>
+            <i class="fa-solid fa-record-vinyl icon-3"></i>
+            <i class="fa-solid fa-sliders icon-4"></i>
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section pattern-bg">
+        <div class="container section-grid">
+            <div class="about-text glass-card">
+                <div class="badge">About the Technology</div>
+                <h2 class="section-title">The Power of <br> <span class="text-gradient">Doubly Linked List</span></h2>
+                <div class="about-paragraphs">
+                    <div class="about-block">
+                        <h3><i class="fa-solid fa-list-ul"></i> What is a Playlist System?</h3>
+                        <p>A smart playlist system manages a dynamic queue of tracks, allowing users to add, remove, and play songs fluidly without rigid indices boundaries.</p>
+                    </div>
+                    <div class="about-block">
+                        <h3><i class="fa-solid fa-arrows-left-right"></i> Why Doubly Linked List?</h3>
+                        <p>Unlike standard arrays, a Doubly Linked List enables instantaneous forward (Next) and backward (Previous) navigation in O(1) time without massive memory re-allocation.</p>
+                    </div>
+                    <div class="about-block">
+                        <h3><i class="fa-solid fa-shuffle"></i> Perfect Shuffle</h3>
+                        <p>Our shuffle mechanism leverages the unique architecture of connected nodes, easily reversing links and orchestrating smart track randomization on the fly.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="assets/mockup.png" alt="Futuristic Music Player Mockup" class="mockup-img floating">
+                <div class="glow-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="features-section dark-gradient">
+        <div class="container text-center">
+            <h2 class="section-title">Core <span class="text-gradient">System Features</span></h2>
+            <p class="section-desc">Experience cutting-edge playlist control through advanced data structures.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card glass-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-plus 🎵"></i></div>
+                    <h3>Dynamic Insertions</h3>
+                    <p>Instantly add new tracks at the beginning or the end of your playlist with zero delay.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-trash 🎵"></i></div>
+                    <h3>Positional Deletion</h3>
+                    <p>Remove any song from your active queue smoothly by disconnecting its node pointers.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-forward-step ⏭️"></i><i class="fa-solid fa-backward-step ⏮️"></i></div>
+                    <h3>Two-Way Traversal</h3>
+                    <p>Fluidly jump between next and previous tracks via direct forward and backward pointers.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-shuffle 🔀"></i></div>
+                    <h3>Smart Reverse Shuffle</h3>
+                    <p>Instantly reverse the playlist order or generate a balanced, weighted shuffle queue.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-list 📋"></i></div>
+                    <h3>Full Display</h3>
+                    <p>Render your current queue instantly. Every node's state is preserved perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE DEMO UI SECTION -->
+    <section id="demo" class="demo-section pattern-bg-2">
+        <div class="container text-center">
+            <h2 class="section-title">Interactive <span class="text-gradient">Live Demo</span></h2>
+            <p class="section-desc">Experience the Doubly Linked List in a real-world player interface.</p>
+
+            <div class="demo-wrapper">
+                <div class="player-app glass-card">
+                    <div class="player-header">
+                        <i class="fa-solid fa-chevron-down"></i>
+                        <span>NOW PLAYING</span>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+
+                    <div class="album-art-container">
+                        <img id="current-album-art" src="assets/album1.png" alt="Album Art">
+                        <div class="audio-wave">
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <div class="track-info">
+                        <h2 id="current-song-title">Neon Nights</h2>
+                        <p id="current-song-artist">Synthwave Explorer</p>
+                    </div>
+
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                        </div>
+                        <div class="time-flex">
+                            <span>1:24</span>
+                            <span>3:45</span>
+                        </div>
+                    </div>
+
+                    <div class="player-controls">
+                        <button id="btn-shuffle" class="control-btn"><i class="fa-solid fa-shuffle"></i></button>
+                        <button id="btn-prev" class="control-btn"><i class="fa-solid fa-backward-step"></i></button>
+                        <button id="btn-play" class="control-btn primary-control"><i class="fa-solid fa-play" id="play-icon"></i></button>
+                        <button id="btn-next" class="control-btn"><i class="fa-solid fa-forward-step"></i></button>
+                        <button id="btn-repeat" class="control-btn"><i class="fa-solid fa-repeat"></i></button>
+                    </div>
+
+                    <div class="playlist-manager">
+                        <div class="input-group">
+                            <input type="text" id="song-input" placeholder="Type a song name...">
+                            <button id="add-front" title="Add to Front" class="small-btn"><i class="fa-solid fa-arrow-turn-up"></i></button>
+                            <button id="add-end" title="Add to End" class="small-btn"><i class="fa-solid fa-arrow-turn-down"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Queue Display -->
+                    <div class="playlist-queue" id="playlist-queue">
+                        <!-- Items injected by JS -->
+                    </div>
+                    <div class="queue-actions">
+                        <button id="delete-curr"><i class="fa-solid fa-trash"></i> Drop Current</button>
+                        <button id="reverse-list"><i class="fa-solid fa-rotate"></i> Reverse List</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKING / FLOW SECTION -->
+    <section id="workflow" class="workflow-section dark-gradient">
+        <div class="container text-center">
+            <h2 class="section-title">System <span class="text-gradient">Workflow</span></h2>
+            <div class="flow-diagram">
+                <div class="flow-step glass-card">
+                    <div class="flow-icon"><i class="fa-solid fa-keyboard"></i></div>
+                    <p>Input Song</p>
+                </div>
+                <i class="fa-solid fa-arrow-right flow-arrow"></i>
+                <div class="flow-step glass-card">
+                    <div class="flow-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                    <p>Insert Node</p>
+                </div>
+                <i class="fa-solid fa-arrow-right flow-arrow"></i>
+                <div class="flow-step glass-card highlight-step">
+                    <div class="flow-icon"><i class="fa-solid fa-route"></i></div>
+                    <p>Traverse & Link</p>
+                </div>
+                <i class="fa-solid fa-arrow-right flow-arrow"></i>
+                <div class="flow-step glass-card">
+                    <div class="flow-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <p>Shuffle / Reverse</p>
+                </div>
+                <i class="fa-solid fa-arrow-right flow-arrow"></i>
+                <div class="flow-step glass-card">
+                    <div class="flow-icon"><i class="fa-solid fa-volume-high"></i></div>
+                    <p>Play Track</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DATA STRUCTURE VISUAL SECTION -->
+    <section id="structure" class="structure-section pattern-bg">
+        <div class="container text-center">
+            <h2 class="section-title">Data Structure <span class="text-gradient">Visualization</span></h2>
+            <p class="section-desc">Look under the hood at how memory and pointers align our playlist.</p>
+            
+            <div class="dll-visual glass-card">
+                <div class="node null-node">NULL</div>
+                <div class="pointer"><i class="fa-solid fa-arrow-left"></i></div>
+                
+                <div class="node song-node">
+                    <span class="node-head">Prev</span>
+                    <span class="node-data">Song 1<br><small>(Head)</small></span>
+                    <span class="node-tail">Next</span>
+                </div>
+                
+                <div class="pointer dual">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </div>
+                
+                <div class="node song-node highlight">
+                    <span class="node-head">Prev</span>
+                    <span class="node-data">Song 2<br><small>(Current)</small></span>
+                    <span class="node-tail">Next</span>
+                </div>
+                
+                <div class="pointer dual">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </div>
+                
+                <div class="node song-node">
+                    <span class="node-head">Prev</span>
+                    <span class="node-data">Song 3<br><small>(Tail)</small></span>
+                    <span class="node-tail">Next</span>
+                </div>
+                
+                <div class="pointer"><i class="fa-solid fa-arrow-right"></i></div>
+                <div class="node null-node">NULL</div>
+            </div>
+
+            <div class="dll-explanation text-left">
+                <div class="explain-card glass-card">
+                    <h4><i class="fa-solid fa-arrow-right text-gradient"></i> Forward Pointer</h4>
+                    <p>Directs the engine to the next track. Powers the "Play Next" functionality.</p>
+                </div>
+                <div class="explain-card glass-card">
+                    <h4><i class="fa-solid fa-arrow-left text-gradient"></i> Backward Pointer</h4>
+                    <p>Maintains history. Powers the "Play Previous" functionality instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADVANTAGES SECTION -->
+    <section id="advantages" class="advantages-section dark-gradient">
+        <div class="container text-center">
+            <h2 class="section-title">Core <span class="text-gradient">Advantages</span></h2>
+            <div class="advantages-grid">
+                <div class="adv-card">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h4>Easy Navigation</h4>
+                    <p>Seamless jumping back and forth across tracks without constraints.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h4>Efficient Memory</h4>
+                    <p>Insert and delete operations in blazing fast O(1) complexity.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fa-solid fa-sliders"></i>
+                    <h4>Flexible Control</h4>
+                    <p>Complete authority over queue order and dynamic rendering.</p>
+                </div>
+                <div class="adv-card">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <h4>Real-time Shuffle</h4>
+                    <p>Complex array shuffling replaced by efficient pointer reversal logic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REAL-WORLD APPLICATIONS & FUTURE -->
+    <section class="split-section pattern-bg-2">
+        <div class="container split-grid">
+            <div class="split-box glass-card">
+                <h2><i class="fa-solid fa-earth-americas"></i> Real-World Applications</h2>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Modern Music Streaming Apps (Spotify, Apple Music)</li>
+                    <li><i class="fa-solid fa-check"></i> Smart TV & Media Players</li>
+                    <li><i class="fa-solid fa-check"></i> Advanced Playlist Management Systems</li>
+                    <li><i class="fa-solid fa-check"></i> Navigation routing histories</li>
+                </ul>
+            </div>
+            <div class="split-box glass-card">
+                <h2><i class="fa-solid fa-rocket"></i> Future Enhancements</h2>
+                <ul>
+                    <li><i class="fa-solid fa-arrow-right"></i> Connect to Real Music/Audio APIs</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> User Authentication & Saved Playlists</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Cloud Data Sync Architecture</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Native Mobile Application Deployment</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> AI Voice Assistant Integration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content text-center">
+            <div class="logo">
+                <i class="fa-solid fa-compact-disc"></i>
+                <span>BeatNode</span>
+            </div>
+            <p>Smart Playlist Shuffle System based on Doubly Linked List</p>
+            <div class="footer-credits">
+                <p>Project by <strong>Your Name</strong></p>
+                <p class="college-name">College Name</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Developed for Academic Demonstration. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
